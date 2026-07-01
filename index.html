@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible"
+content="IE=edge">
+<meta name="format-detection"
+content="telephone=no">
+<title>CECYTEM</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+width:100%;
+overflow-x:hidden;
+-webkit-text-size-adjust:100%;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:
+max(20px,env(safe-area-inset-top))
+20px
+max(20px,env(safe-area-inset-bottom));
+background:
+linear-gradient(135deg,#08203e,#0ea5e9);
+font-family:Arial,sans-serif;
+overflow-x:hidden;
+-webkit-font-smoothing:antialiased;
+}
+
+.caja{
+width:100%;
+max-width:500px;
+padding:30px;
+text-align:center;
+background:
+rgba(255,255,255,.12);
+border-radius:25px;
+color:white;
+box-shadow:0 0 30px cyan;
+backdrop-filter:blur(10px);
+-webkit-backdrop-filter:blur(10px);
+}
+
+h1{
+font-size:35px;
+word-break:break-word;
+margin-bottom:18px;
+}
+
+p{
+font-size:18px;
+line-height:1.6;
+margin-bottom:15px;
+}
+
+img{
+width:100%;
+max-width:300px;
+height:auto;
+border-radius:15px;
+display:block;
+margin:auto;
+}
+
+button{
+margin-top:20px;
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:#00ff99;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+max-width:100%;
+-webkit-tap-highlight-color:transparent;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+button:active{
+transform:scale(.98)
+}
+
+P1{
+display:block;
+font-size:12px;
+line-height:1.5;
+margin-top:20px;
+}
+@media(max-width:768px){
+.caja{
+padding:24px;
+}
+
+h1{
+font-size:30px;
+}
+
+p{
+font-size:16px;
+}
+
+button{
+font-size:16px;
+}
+}
+@media(max-width:480px){
+.caja{
+padding:20px;
+border-radius:18px;
+}
+
+h1{
+font-size:24px;
+}
+
+p{
+font-size:15px;
+}
+
+button{
+width:100%;
+font-size:15px;
+padding:14px;
+}
+
+img{
+max-width:230px;
+}
+
+P1{
+font-size:10px;
+}
+}
+@media (orientation:landscape){
+body{
+padding:20px;
+}
+}
+</style>
+</head>
+<body>
+<div class="caja">
+<h1>
+Senderos de Fe en Tezoyuca
+</h1>
+<p>
+Inspirado en las estructuras que dominan el paisaje del municipio.
+</p>
+<img src="images.jpg">
+<p></p>
+<a href="index.html">
+<button>INICIAR</button>
+</a>
+<p></p>
+<P1>
+© TODOS LOS DERECHOS SON RESERVADOS Y PRIVADOS CREADOS POR:
+("ALUMNOS DEL PLANTEL CECYTEM TEZOYUCA ESTADO DE MÉXICO.")
+</P1>
+</div>
+</body>
+</html>
